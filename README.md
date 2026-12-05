@@ -35,4 +35,4 @@ I build practical security tools and software projects, and learn through hands-
 
 ## 📫 Connect
 
-[Email](mailto:g8805664808@gmail.com) · LinkedIn profile link pending
+[Email](mailto:g8805664808@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gayatri-giri-352837365/)
