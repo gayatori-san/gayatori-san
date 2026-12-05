@@ -19,6 +19,11 @@ I build practical security tools and software projects, and learn through hands-
 - **[NetVelocity](https://github.com/gayatori-san/netvelocity-speed-tester)** — browser-based network speed tester for download, upload, ping, and jitter measurements.
 - **Phish or Fish** — phishing-awareness game; currently in development.
 
+## 🧪 Hands-on Learning & CTF Profiles
+
+- [TryHackMe](https://tryhackme.com/p/gayatriii) — hands-on cybersecurity learning profile.
+- [CyLab Academy / pico](https://learn.cylabacademy.org/users/gayatriii) — CTF and practical learning profile.
+
 ## 🧰 Technologies
 
 `Python` · `Linux` · `Bash` · `C++` · `HTML/CSS` · `JavaScript` · `Kotlin` · `Flask` · `Git/GitHub`
