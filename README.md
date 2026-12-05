@@ -1,6 +1,6 @@
 # Hi, I'm Gayatri Giri 👋
 
-**B.Tech Information Technology student | Cybersecurity | Python | Linux**
+**B.Tech Information Technology student | Cybersecurity | Linux**
 
 I build practical security tools and software projects, and learn through hands-on labs, CTF practice, and experimentation.
 
