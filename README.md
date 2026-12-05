@@ -3,10 +3,7 @@
 **B.Tech Information Technology student | Cybersecurity | Python | Linux**
 
 I build practical security tools and software projects, and learn through hands-on labs, CTF practice, and experimentation.
-
-**Pankh Cyber Solution — OSINT & Threat Intelligence Intern**
-
-🌐 [Portfolio](https://gayatori-san.github.io/) · 💻 [GitHub repositories](https://github.com/gayatori-san?tab=repositories)
+🌐 [Portfolio](https://gayatori-san-github-io.vercel.app/) · 💻 [GitHub repositories](https://github.com/gayatori-san?tab=repositories)
 
 ---
 
