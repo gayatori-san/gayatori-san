@@ -1,4 +1,4 @@
-# Hi, I'm Gayatri Giri 👋
+# Hi, I'm Gayatri Giri 🎀
 
 **B.Tech Information Technology student | Cybersecurity | Linux**
 
