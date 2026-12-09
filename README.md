@@ -9,7 +9,7 @@ I build practical security tools and software projects, and learn through hands-
 
 ## 🛡️ Featured Cybersecurity Projects
 
-- **[CyberQuest](https://cyquest.vercel.app/)** — interactive cybersecurity learning game featuring Red Team and Blue Team paths.
+- **[CyQuest](https://cyquest.vercel.app/)** — interactive cybersecurity learning game featuring Red Team and Blue Team paths.
 - **[NetShield](https://github.com/gayatori-san/netshield)** — educational network-monitoring and attack-detection dashboard that analyses PCAP, demo, and authorised live-capture traffic using transparent heuristics.
 - **[VAULTline](https://github.com/gayatori-san/VAULTline)** — browser-based password-strength checker with Have I Been Pwned Pwned Passwords screening using k-anonymity.
 - **[Polybius Cipher Tool](https://github.com/gayatori-san/polybius-cipher-tool)** — Python CLI and browser-based encoder/decoder for a workshop-specific Polybius square.
