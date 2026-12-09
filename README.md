@@ -1,6 +1,5 @@
 # Hi, I'm Gayatri Giri 🎀
-
-**B.Tech Information Technology student | Cybersecurity | Linux**
+[Portfolio](https://github.com/gayatori-san/gayatori-san.github.io)
 
 I build practical security tools and software projects, and learn through hands-on labs, CTF practice, and experimentation.
 
@@ -34,7 +33,9 @@ I build practical security tools and software projects, and learn through hands-
 
 ## 🏆 More Projects
 
-[SpendSmart AI](https://github.com/gayatori-san/Spendsmart-AI) · [VASTUPRO](https://github.com/gayatori-san/VASTUPRO) · [Hybrdcast](https://github.com/gayatori-san/hybrdcast) · [Portfolio Website](https://github.com/gayatori-san/gayatori-san.github.io)
+[SpendSmart AI](https://github.com/gayatori-san/Spendsmart-AI) 
+[VASTUPRO](https://github.com/gayatori-san/VASTUPRO) 
+[Hybrdcast](https://github.com/gayatori-san/hybrdcast) 
 
 ## 📫 Connect
 
