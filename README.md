@@ -1,6 +1,4 @@
 # Hi, I'm Gayatri Giri 🎀
-[Portfolio](https://github.com/gayatori-san/gayatori-san.github.io)
-
 I build practical security tools and software projects, and learn through hands-on labs, CTF practice, and experimentation.
 
 🌐 [Portfolio](https://gayatori-san-github-io.vercel.app/) · 💻 [GitHub repositories](https://github.com/gayatori-san?tab=repositories)
