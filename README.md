@@ -30,10 +30,7 @@ I build practical security tools and software projects, and learn through hands-
 - Penetration Testing
 
 ## 🏆 More Projects
-
-[SpendSmart AI](https://github.com/gayatori-san/Spendsmart-AI) 
 [VASTUPRO](https://github.com/gayatori-san/VASTUPRO) 
-[Hybrdcast](https://github.com/gayatori-san/hybrdcast) 
 
 ## 📫 Connect
 
